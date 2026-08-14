@@ -15,7 +15,8 @@
 		"lib",
 		"cordis.patch.yml",
 		"README.md",
-		"scripts/postinstall.mjs"
+		"scripts/postinstall.mjs",
+		"scripts/prepare.mjs"
 	],
 	"publishConfig": {
 		"access": "public"
@@ -29,7 +30,7 @@
 		"typecheck": "tsc -p tsconfig.json --noEmit",
 		"check": "pnpm run format:check && pnpm run lint && pnpm run typecheck && pnpm run build",
 		"postinstall": "node scripts/postinstall.mjs",
-		"prepare": "lefthook install"
+		"prepare": "node scripts/prepare.mjs"
 	},
 	"keywords": [
 		"deepseek-harness",
