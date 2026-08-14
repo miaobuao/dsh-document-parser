@@ -1,0 +1,3 @@
+- insert:
+    - id: document-parser
+      name: 'dsh-document-parser'
